@@ -64,8 +64,10 @@ class Settings(BaseSettings):
     public_demo_api: bool = True
 
     # Model tiers used by the agents (see docs/architecture.md)
-    model_nano: str = "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B"
-    model_super: str = "nvidia/nemotron-3-super-120b-a12b"
+    # Updated Dec 4, 2026: Nemotron 3 models deprecated Nov 9, 2026 on Nebius Token Factory.
+    # Replaced Nano with 3.5-Lightning (3B active), Super with 3.5-Super-VL (12B active, multimodal).
+    model_nano: str = "nvidia/Nemotron-3.5-Lightning"
+    model_super: str = "nvidia/Nemotron-3.5-Super-VL"
     model_ultra: str = "nvidia/Nemotron-3-Ultra-550b-a55b"
 
     # Per-call timeout (seconds) by tier; reasoning models on Super/Ultra are slower.
